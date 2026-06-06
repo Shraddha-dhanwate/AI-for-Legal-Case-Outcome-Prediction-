@@ -77,11 +77,6 @@ Multilingual Support: Integrating Marathi, Hindi, and Tamil.
 
 Granular Predictions: Predicting sentence lengths and settlement amounts.
 
-## 🚀 Installation & Setup
 
-### 1. Clone the Repository
-```bash
-git clone [https://github.com/Nikhil270703/AI-For-legal-case-outcome-prediction.git](https://github.com/Nikhil270703/AI-For-legal-case-outcome-prediction.git)
-cd AI-For-legal-case-outcome-prediction
 
 
